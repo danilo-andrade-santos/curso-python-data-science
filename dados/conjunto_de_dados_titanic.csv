@@ -1,0 +1,419 @@
+﻿ID_Passageiro;Sobreviveu;Classe;Nome;Sexo;Idade
+892;Não Sobreviveu;3;Kelly, Mr. James;Mas;34
+893;Sobreviveu;3;Wilkes, Mrs. James (Ellen Needs);Fem;47
+894;Não Sobreviveu;2;Myles, Mr. Thomas Francis;Mas;62
+895;Não Sobreviveu;3;Wirz, Mr. Albert;Mas;27
+896;Sobreviveu;3;Hirvonen, Mrs. Alexander (Helga E Lindqvist);Fem;22
+897;Não Sobreviveu;3;Svensson, Mr. Johan Cervin;Mas;14
+898;Não Sobreviveu;3;Connolly, Miss. Kate;Fem;30
+899;Não Sobreviveu;2;Caldwell, Mr. Albert Francis;Mas;26
+900;Sobreviveu;3;Abrahim, Mrs. Joseph (Sophie Halaut Easu);Fem;18
+901;Não Sobreviveu;3;Davies, Mr. John Samuel;Mas;21
+902;Não Sobreviveu;3;Ilieff, Mr. Ylio;Mas;25
+903;Não Sobreviveu;1;Jones, Mr. Charles Cresson;Mas;46
+904;Sobreviveu;1;Snyder, Mrs. John Pillsbury (Nelle Stevenson);Fem;23
+905;Não Sobreviveu;2;Howard, Mr. Benjamin;Mas;63
+906;Sobreviveu;1;Chaffee, Mrs. Herbert Fuller (Carrie Constance Toogood);Fem;47
+907;Sobreviveu;2;del Carlo, Mrs. Sebastiano (Argenia Genovesi);Fem;24
+908;Não Sobreviveu;2;Keane, Mr. Daniel;Mas;35
+909;Não Sobreviveu;3;Assaf, Mr. Gerios;Mas;21
+910;Sobreviveu;3;Ilmakangas, Miss. Ida Livija;Fem;27
+911;Sobreviveu;3;"Assaf Khalil, Mrs. Mariana (Miriam"")""";Fem;45
+912;Não Sobreviveu;1;Rothschild, Mr. Martin;Mas;55
+913;Sobreviveu;3;Olsen, Master. Artur Karl;Mas;9
+914;Sobreviveu;1;Flegenheim, Mrs. Alfred (Antoinette);Fem;10
+915;Não Sobreviveu;1;Williams, Mr. Richard Norris II;Mas;21
+916;Sobreviveu;1;Ryerson, Mrs. Arthur Larned (Emily Maria Borie);Fem;48
+917;Não Sobreviveu;3;Robins, Mr. Alexander A;Mas;50
+918;Sobreviveu;1;Ostby, Miss. Helene Ragnhild;Fem;22
+919;Não Sobreviveu;3;Daher, Mr. Shedid;Mas;22
+920;Não Sobreviveu;1;Brady, Mr. John Bertram;Mas;41
+921;Não Sobreviveu;3;Samaan, Mr. Elias;Mas;40
+922;Não Sobreviveu;2;Louch, Mr. Charles Alexander;Mas;50
+923;Não Sobreviveu;2;Jefferys, Mr. Clifford Thomas;Mas;24
+924;Sobreviveu;3;Dean, Mrs. Bertram (Eva Georgetta Light);Fem;33
+925;Sobreviveu;3;"Johnston, Mrs. Andrew G (Elizabeth Lily"" Watson)""";Fem;25
+926;Não Sobreviveu;1;Mock, Mr. Philipp Edmund;Mas;30
+927;Não Sobreviveu;3;"Katavelas, Mr. Vassilios (Catavelas Vassilios"")""";Mas;18
+928;Sobreviveu;3;Roth, Miss. Sarah A;Fem;5
+929;Sobreviveu;3;Cacic, Miss. Manda;Fem;21
+930;Não Sobreviveu;3;Sap, Mr. Julius;Mas;25
+931;Não Sobreviveu;3;Hee, Mr. Ling;Mas;40
+932;Não Sobreviveu;3;Karun, Mr. Franz;Mas;39
+933;Não Sobreviveu;1;Franklin, Mr. Thomas Parham;Mas;25
+934;Não Sobreviveu;3;Goldsmith, Mr. Nathan;Mas;41
+935;Sobreviveu;2;Corbett, Mrs. Walter H (Irene Colvin);Fem;30
+936;Sobreviveu;1;Kimball, Mrs. Edwin Nelson Jr (Gertrude Parsons);Fem;45
+937;Não Sobreviveu;3;Peltomaki, Mr. Nikolai Johannes;Mas;25
+938;Não Sobreviveu;1;Chevre, Mr. Paul Romaine;Mas;45
+939;Não Sobreviveu;3;Shaughnessy, Mr. Patrick;Mas;40
+940;Sobreviveu;1;Bucknell, Mrs. William Robert (Emma Eliza Ward);Fem;60
+941;Não Sobreviveu;3;"Coutts, Mrs. William (Winnie Minnie"" Treanor)""";Fem;36
+942;Não Sobreviveu;1;Smith, Mr. Lucien Philip;Mas;24
+943;Não Sobreviveu;2;Pulbaum, Mr. Franz;Mas;27
+944;Sobreviveu;2;"Hocking, Miss. Ellen Nellie""""";Fem;20
+945;Sobreviveu;1;Fortune, Miss. Ethel Flora;Fem;28
+946;Não Sobreviveu;2;Mangiavacchi, Mr. Serafino Emilio;Mas;50
+947;Não Sobreviveu;3;Rice, Master. Albert;Mas;10
+948;Não Sobreviveu;3;Cor, Mr. Bartol;Mas;35
+949;Não Sobreviveu;3;Abelseth, Mr. Olaus Jorgensen;Mas;25
+950;Não Sobreviveu;3;Davison, Mr. Thomas Henry;Mas;26
+951;Sobreviveu;1;Chaudanson, Miss. Victorine;Fem;36
+952;Não Sobreviveu;3;Dika, Mr. Mirko;Mas;17
+953;Sobreviveu;2;McCrae, Mr. Arthur Gordon;Mas;32
+954;Não Sobreviveu;3;Bjorklund, Mr. Ernst Herbert;Mas;18
+955;Sobreviveu;3;Bradley, Miss. Bridget Delia;Fem;22
+956;Sobreviveu;1;Ryerson, Master. John Borie;Mas;9
+957;Sobreviveu;2;Corey, Mrs. Percy C (Mary Phyllis Elizabeth Miller);Fem;25
+958;Sobreviveu;3;Burns, Miss. Mary Delia;Fem;18
+959;Não Sobreviveu;1;Moore, Mr. Clarence Bloomfield;Mas;47
+960;Não Sobreviveu;1;Tucker, Mr. Gilbert Milligan Jr;Mas;31
+961;Sobreviveu;1;Fortune, Mrs. Mark (Mary McDougald);Fem;60
+962;Sobreviveu;3;Mulvihill, Miss. Bertha E;Fem;24
+963;Não Sobreviveu;3;Minkoff, Mr. Lazar;Mas;21
+964;Sobreviveu;3;Nieminen, Miss. Manta Josefina;Fem;29
+965;Não Sobreviveu;1;Ovies y Rodriguez, Mr. Servando;Mas;28
+966;Sobreviveu;1;Geiger, Miss. Amalie;Fem;35
+967;Não Sobreviveu;1;Keeping, Mr. Edwin;Mas;32
+968;Não Sobreviveu;3;Miles, Mr. Frank;Mas;23
+969;Sobreviveu;1;Cornell, Mrs. Robert Clifford (Malvina Helen Lamson);Fem;55
+970;Não Sobreviveu;2;Aldworth, Mr. Charles Augustus;Mas;30
+971;Sobreviveu;3;Doyle, Miss. Elizabeth;Fem;24
+972;Sobreviveu;3;Boulos, Master. Akar;Mas;6
+973;Não Sobreviveu;1;Straus, Mr. Isidor;Mas;67
+974;Não Sobreviveu;1;Case, Mr. Howard Brown;Mas;49
+975;Não Sobreviveu;3;Demetri, Mr. Marinko;Mas;33
+976;Não Sobreviveu;2;Lamb, Mr. John Joseph;Mas;25
+977;Não Sobreviveu;3;Khalil, Mr. Betros;Mas;34
+978;Não Sobreviveu;3;Barry, Miss. Julia;Fem;27
+979;Sobreviveu;3;Badman, Miss. Emily Louisa;Fem;18
+980;Sobreviveu;3;O'Donoghue, Ms. Bridget;Fem;5
+981;Sobreviveu;2;Wells, Master. Ralph Lester;Mas;2
+982;Sobreviveu;3;Dyker, Mrs. Adolf Fredrik (Anna Elisabeth Judith Andersson);Fem;22
+983;Não Sobreviveu;3;Pedersen, Mr. Olaf;Mas;40
+984;Sobreviveu;1;Davidson, Mrs. Thornton (Orian Hays);Fem;27
+985;Não Sobreviveu;3;Guest, Mr. Robert;Mas;37
+986;Não Sobreviveu;1;Birnbaum, Mr. Jakob;Mas;25
+987;Não Sobreviveu;3;Tenglin, Mr. Gunnar Isidor;Mas;25
+988;Sobreviveu;1;Cavendish, Mrs. Tyrell William (Julia Florence Siegel);Fem;76
+989;Não Sobreviveu;3;Makinen, Mr. Kalle Edvard;Mas;29
+990;Sobreviveu;3;Braf, Miss. Elin Ester Maria;Fem;20
+991;Não Sobreviveu;3;Nancarrow, Mr. William Henry;Mas;33
+992;Sobreviveu;1;Stengel, Mrs. Charles Emil Henry (Annie May Morris);Fem;43
+993;Não Sobreviveu;2;Weisz, Mr. Leopold;Mas;27
+994;Não Sobreviveu;3;Foley, Mr. William;Mas;33
+995;Não Sobreviveu;3;Johansson Palmquist, Mr. Oskar Leander;Mas;26
+996;Sobreviveu;3;"Thomas, Mrs. Alexander (Thamine Thelma"")""";Fem;16
+997;Não Sobreviveu;3;Holthen, Mr. Johan Martin;Mas;28
+998;Não Sobreviveu;3;Buckley, Mr. Daniel;Mas;21
+999;Não Sobreviveu;3;Ryan, Mr. Edward;Mas;38
+1000;Não Sobreviveu;3;"Willer, Mr. Aaron (Abi Weller"")""";Mas;39
+1001;Não Sobreviveu;2;Swane, Mr. George;Mas;18
+1002;Não Sobreviveu;2;Stanton, Mr. Samuel Ward;Mas;41
+1003;Sobreviveu;3;Shine, Miss. Ellen Natalia;Fem;6
+1004;Sobreviveu;1;Evans, Miss. Edith Corse;Fem;36
+1005;Sobreviveu;3;Buckley, Miss. Katherine;Fem;18
+1006;Sobreviveu;1;Straus, Mrs. Isidor (Rosalie Ida Blun);Fem;63
+1007;Não Sobreviveu;3;Chronopoulos, Mr. Demetrios;Mas;18
+1008;Não Sobreviveu;3;Thomas, Mr. John;Mas;55
+1009;Sobreviveu;3;Sandstrom, Miss. Beatrice Irene;Fem;1
+1010;Sobreviveu;1;Beattie, Mr. Thomson;Mas;36
+1011;Sobreviveu;2;Chapman, Mrs. John Henry (Sara Elizabeth Lawry);Fem;29
+1012;Sobreviveu;2;Watt, Miss. Bertha J;Fem;12
+1013;Não Sobreviveu;3;Kiernan, Mr. John;Mas;35
+1014;Sobreviveu;1;Schabert, Mrs. Paul (Emma Mock);Fem;35
+1015;Não Sobreviveu;3;Carver, Mr. Alfred John;Mas;28
+1016;Não Sobreviveu;3;Kennedy, Mr. John;Mas;38
+1017;Não Sobreviveu;3;Cribb, Miss. Laura Alice;Fem;17
+1018;Não Sobreviveu;3;Brobeck, Mr. Karl Rudolf;Mas;22
+1019;Sobreviveu;3;McCoy, Miss. Alicia;Fem;8
+1020;Não Sobreviveu;2;Bowenur, Mr. Solomon;Mas;42
+1021;Não Sobreviveu;3;Petersen, Mr. Marius;Mas;24
+1022;Não Sobreviveu;3;Spinner, Mr. Henry John;Mas;32
+1023;Não Sobreviveu;1;Gracie, Col. Archibald IV;Mas;53
+1024;Sobreviveu;3;Lefebre, Mrs. Frank (Frances);Fem;7
+1025;Não Sobreviveu;3;Thomas, Mr. Charles P;Mas;36
+1026;Não Sobreviveu;3;Dintcheff, Mr. Valtcho;Mas;43
+1027;Não Sobreviveu;3;Carlsson, Mr. Carl Robert;Mas;24
+1028;Não Sobreviveu;3;Zakarian, Mr. Mapriededer;Mas;26
+1029;Não Sobreviveu;2;Schmidt, Mr. August;Mas;26
+1030;Sobreviveu;3;Drapkin, Miss. Jennie;Fem;23
+1031;Não Sobreviveu;3;Goodwin, Mr. Charles Frederick;Mas;40
+1032;Sobreviveu;3;Goodwin, Miss. Jessie Allis;Fem;10
+1033;Sobreviveu;1;Daniels, Miss. Sarah;Fem;33
+1034;Não Sobreviveu;1;Ryerson, Mr. Arthur Larned;Mas;61
+1035;Não Sobreviveu;2;Beauchamp, Mr. Henry James;Mas;28
+1036;Sobreviveu;1;"Lindeberg-Lind, Mr. Erik Gustaf (Mr Edward Lingrey"")""";Mas;42
+1037;Não Sobreviveu;3;Vander Planke, Mr. Julius;Mas;31
+1038;Não Sobreviveu;1;Hilliard, Mr. Herbert Henry;Mas;44
+1039;Não Sobreviveu;3;Davies, Mr. Evan;Mas;22
+1040;Não Sobreviveu;1;Crafton, Mr. John Bertram;Mas;34
+1041;Não Sobreviveu;2;Lahtinen, Rev. William;Mas;30
+1042;Sobreviveu;1;Earnshaw, Mrs. Boulton (Olive Potter);Fem;23
+1043;Não Sobreviveu;3;Matinoff, Mr. Nicola;Mas;33
+1044;Não Sobreviveu;3;Storey, Mr. Thomas;Mas;60
+1045;Sobreviveu;3;Klasen, Mrs. (Hulda Kristina Eugenia Lofqvist);Fem;36
+1046;Não Sobreviveu;3;Asplund, Master. Filip Oscar;Mas;13
+1047;Não Sobreviveu;3;Duquemin, Mr. Joseph;Mas;24
+1048;Sobreviveu;1;Bird, Miss. Ellen;Fem;29
+1049;Sobreviveu;3;Lundin, Miss. Olga Elida;Fem;23
+1050;Não Sobreviveu;1;Borebank, Mr. John James;Mas;42
+1051;Sobreviveu;3;Peacock, Mrs. Benjamin (Edith Nile);Fem;26
+1052;Sobreviveu;3;Smyth, Miss. Julia;Fem;11
+1053;Sobreviveu;3;Touma, Master. Georges Youssef;Mas;7
+1054;Sobreviveu;2;Wright, Miss. Marion;Fem;26
+1055;Não Sobreviveu;3;Pearce, Mr. Ernest;Mas;39
+1056;Não Sobreviveu;2;Peruschitz, Rev. Joseph Maria;Mas;41
+1057;Sobreviveu;3;Kink-Heilmann, Mrs. Anton (Luise Heilmann);Fem;26
+1058;Não Sobreviveu;1;Brandeis, Mr. Emil;Mas;48
+1059;Não Sobreviveu;3;Ford, Mr. Edward Watson;Mas;18
+1060;Sobreviveu;1;Cassebeer, Mrs. Henry Arthur Jr (Eleanor Genevieve Fosdick);Fem;8
+1061;Não Sobreviveu;3;Hellstrom, Miss. Hilda Maria;Fem;22
+1062;Não Sobreviveu;3;Lithman, Mr. Simon;Mas;33
+1063;Não Sobreviveu;3;Zakarian, Mr. Ortin;Mas;27
+1064;Não Sobreviveu;3;Dyker, Mr. Adolf Fredrik;Mas;23
+1065;Não Sobreviveu;3;Torfa, Mr. Assad;Mas;25
+1066;Não Sobreviveu;3;Asplund, Mr. Carl Oscar Vilhelm Gustafsson;Mas;40
+1067;Sobreviveu;2;Brown, Miss. Edith Eileen;Fem;15
+1068;Sobreviveu;2;Sincock, Miss. Maude;Fem;20
+1069;Não Sobreviveu;1;Stengel, Mr. Charles Emil Henry;Mas;54
+1070;Sobreviveu;2;Becker, Mrs. Allen Oliver (Nellie E Baumgardner);Fem;36
+1071;Sobreviveu;1;Compton, Mrs. Alexander Taylor (Mary Eliza Ingersoll);Fem;64
+1072;Não Sobreviveu;2;McCrie, Mr. James Matthew;Mas;30
+1073;Não Sobreviveu;1;Compton, Mr. Alexander Taylor Jr;Mas;37
+1074;Sobreviveu;1;Marvin, Mrs. Daniel Warner (Mary Graham Carmichael Farquarson);Fem;18
+1075;Não Sobreviveu;3;Lane, Mr. Patrick;Mas;27
+1076;Sobreviveu;1;Douglas, Mrs. Frederick Charles (Mary Helene Baxter);Fem;27
+1077;Não Sobreviveu;2;Maybery, Mr. Frank Hubert;Mas;40
+1078;Sobreviveu;2;Phillips, Miss. Alice Frances Louisa;Fem;21
+1079;Não Sobreviveu;3;Davies, Mr. Joseph;Mas;17
+1080;Sobreviveu;3;Sage, Miss. Ada;Fem;6
+1081;Não Sobreviveu;2;Veal, Mr. James;Mas;40
+1082;Não Sobreviveu;2;Angle, Mr. William A;Mas;34
+1083;Não Sobreviveu;1;Salomon, Mr. Abraham L;Mas;33
+1084;Não Sobreviveu;3;van Billiard, Master. Walter John;Mas;12
+1085;Não Sobreviveu;2;Lingane, Mr. John;Mas;61
+1086;Sobreviveu;2;Drew, Master. Marshall Brines;Mas;8
+1087;Não Sobreviveu;3;Karlsson, Mr. Julius Konrad Eugen;Mas;33
+1088;Sobreviveu;1;Spedden, Master. Robert Douglas;Mas;6
+1089;Sobreviveu;3;Nilsson, Miss. Berta Olivia;Fem;18
+1090;Não Sobreviveu;2;Baimbrigge, Mr. Charles Robert;Mas;23
+1091;Sobreviveu;3;Rasmussen, Mrs. (Lena Jacobsen Solvang);Fem;26
+1092;Sobreviveu;3;Murphy, Miss. Nora;Fem;7
+1093;Sobreviveu;3;Danbom, Master. Gilbert Sigvard Emanuel;Mas;1
+1094;Sobreviveu;1;Astor, Col. John Jacob;Mas;47
+1095;Sobreviveu;2;Quick, Miss. Winifred Vera;Fem;8
+1096;Não Sobreviveu;2;Andrew, Mr. Frank Thomas;Mas;25
+1097;Não Sobreviveu;1;Omont, Mr. Alfred Fernand;Mas;15
+1098;Sobreviveu;3;McGowan, Miss. Katherine;Fem;35
+1099;Não Sobreviveu;2;Collett, Mr. Sidney C Stuart;Mas;24
+1100;Sobreviveu;1;Rosenbaum, Miss. Edith Louise;Fem;33
+1101;Não Sobreviveu;3;Delalic, Mr. Redjo;Mas;25
+1102;Não Sobreviveu;3;Andersen, Mr. Albert Karvin;Mas;32
+1103;Não Sobreviveu;3;Finoli, Mr. Luigi;Mas;33
+1104;Não Sobreviveu;2;Deacon, Mr. Percy William;Mas;17
+1105;Não Sobreviveu;2;Howard, Mrs. Benjamin (Ellen Truelove Arman);Fem;60
+1106;Sobreviveu;3;Andersson, Miss. Ida Augusta Margareta;Fem;38
+1107;Não Sobreviveu;1;Head, Mr. Christopher;Mas;42
+1108;Sobreviveu;3;Mahon, Miss. Bridget Delia;Fem;13
+1109;Não Sobreviveu;1;Wick, Mr. George Dennick;Mas;57
+1110;Sobreviveu;1;Widener, Mrs. George Dunton (Eleanor Elkins);Fem;50
+1111;Não Sobreviveu;3;Thomson, Mr. Alexander Morrison;Mas;36
+1112;Sobreviveu;2;Duran y More, Miss. Florentina;Fem;30
+1113;Não Sobreviveu;3;Reynolds, Mr. Harold J;Mas;21
+1114;Sobreviveu;2;Cook, Mrs. (Selena Rogers);Fem;22
+1115;Não Sobreviveu;3;Karlsson, Mr. Einar Gervasius;Mas;21
+1116;Sobreviveu;1;Candee, Mrs. Edward (Helen Churchill Hungerford);Fem;53
+1117;Sobreviveu;3;"Moubarek, Mrs. George (Omine Amenia"" Alexander)""";Fem;33
+1118;Não Sobreviveu;3;Asplund, Mr. Johan Charles;Mas;23
+1119;Não Sobreviveu;3;McNeill, Miss. Bridget;Fem;56
+1120;Não Sobreviveu;3;Everett, Mr. Thomas James;Mas;40
+1121;Não Sobreviveu;2;Hocking, Mr. Samuel James Metcalfe;Mas;36
+1122;Sobreviveu;2;Sweet, Mr. George Frederick;Mas;14
+1123;Sobreviveu;1;Willard, Miss. Constance;Fem;21
+1124;Não Sobreviveu;3;Wiklund, Mr. Karl Johan;Mas;21
+1125;Não Sobreviveu;3;Linehan, Mr. Michael;Mas;23
+1126;Não Sobreviveu;1;Cumings, Mr. John Bradley;Mas;39
+1127;Não Sobreviveu;3;Vendel, Mr. Olof Edvin;Mas;20
+1128;Não Sobreviveu;1;Warren, Mr. Frank Manley;Mas;64
+1129;Não Sobreviveu;3;Baccos, Mr. Raffull;Mas;20
+1130;Sobreviveu;2;Hiltunen, Miss. Marta;Fem;18
+1131;Sobreviveu;1;Douglas, Mrs. Walter Donald (Mahala Dutton);Fem;48
+1132;Sobreviveu;1;Lindstrom, Mrs. Carl Johan (Sigrid Posse);Fem;55
+1133;Sobreviveu;2;Christy, Mrs. (Alice Frances);Fem;45
+1134;Sobreviveu;1;Spedden, Mr. Frederic Oakley;Mas;45
+1135;Não Sobreviveu;3;Hyman, Mr. Abraham;Mas;23
+1136;Não Sobreviveu;3;"Johnston, Master. William Arthur Willie""""";Mas;23
+1137;Não Sobreviveu;1;Kenyon, Mr. Frederick R;Mas;41
+1138;Sobreviveu;2;Karnes, Mrs. J Frank (Claire Bennett);Fem;22
+1139;Não Sobreviveu;2;Drew, Mr. James Vivian;Mas;42
+1140;Sobreviveu;2;Hold, Mrs. Stephen (Annie Margaret Hill);Fem;29
+1141;Sobreviveu;3;"Khalil, Mrs. Betros (Zahie Maria"" Elias)""";Fem;26
+1142;Sobreviveu;2;West, Miss. Barbara J;Fem;1
+1143;Não Sobreviveu;3;Abrahamsson, Mr. Abraham August Johannes;Mas;20
+1144;Não Sobreviveu;1;Clark, Mr. Walter Miller;Mas;27
+1145;Não Sobreviveu;3;Salander, Mr. Karl Johan;Mas;24
+1146;Não Sobreviveu;3;Wenzel, Mr. Linhart;Mas;32
+1147;Não Sobreviveu;3;MacKay, Mr. George William;Mas;25
+1148;Não Sobreviveu;3;Mahon, Mr. John;Mas;26
+1149;Não Sobreviveu;3;Niklasson, Mr. Samuel;Mas;28
+1150;Sobreviveu;2;Bentham, Miss. Lilian W;Fem;19
+1151;Não Sobreviveu;3;Midtsjo, Mr. Karl Albert;Mas;21
+1152;Não Sobreviveu;3;de Messemaeker, Mr. Guillaume Joseph;Mas;36
+1153;Não Sobreviveu;3;Nilsson, Mr. August Ferdinand;Mas;21
+1154;Sobreviveu;2;"Wells, Mrs. Arthur Henry (Addie"" Dart Trevaskis)""";Fem;29
+1155;Sobreviveu;3;Klasen, Miss. Gertrud Emilia;Fem;1
+1156;Não Sobreviveu;2;Portaluppi, Mr. Emilio Ilario Giuseppe;Mas;30
+1157;Não Sobreviveu;3;Lyntakoff, Mr. Stanko;Mas;33
+1158;Não Sobreviveu;1;Chisholm, Mr. Roderick Robert Crispin;Mas;25
+1159;Não Sobreviveu;3;Warren, Mr. Charles William;Mas;56
+1160;Sobreviveu;3;Howard, Miss. May Elizabeth;Fem;14
+1161;Não Sobreviveu;3;Pokrnic, Mr. Mate;Mas;17
+1162;Não Sobreviveu;1;McCaffry, Mr. Thomas Francis;Mas;46
+1163;Não Sobreviveu;3;Fox, Mr. Patrick;Mas;23
+1164;Sobreviveu;1;Clark, Mrs. Walter Miller (Virginia McDowell);Fem;26
+1165;Sobreviveu;3;Lennon, Miss. Mary;Fem;56
+1166;Não Sobreviveu;3;Saade, Mr. Jean Nassr;Mas;26
+1167;Sobreviveu;2;Bryhl, Miss. Dagmar Jenny Ingeborg ;Fem;20
+1168;Não Sobreviveu;2;Parker, Mr. Clifford Richard;Mas;28
+1169;Não Sobreviveu;2;Faunthorpe, Mr. Harry;Mas;40
+1170;Não Sobreviveu;2;Ware, Mr. John James;Mas;30
+1171;Não Sobreviveu;2;Oxenham, Mr. Percy Thomas;Mas;22
+1172;Sobreviveu;3;Oreskovic, Miss. Jelka;Fem;23
+1173;Sobreviveu;3;Peacock, Master. Alfred Edward;Mas;1
+1174;Sobreviveu;3;Fleming, Miss. Honora;Fem;10
+1175;Sobreviveu;3;Touma, Miss. Maria Youssef;Fem;9
+1176;Sobreviveu;3;Rosblom, Miss. Salli Helena;Fem;2
+1177;Não Sobreviveu;3;Dennis, Mr. William;Mas;36
+1178;Não Sobreviveu;3;Franklin, Mr. Charles (Charles Fardon);Mas;26
+1179;Não Sobreviveu;1;Snyder, Mr. John Pillsbury;Mas;24
+1180;Não Sobreviveu;3;Mardirosian, Mr. Sarkis;Mas;55
+1181;Não Sobreviveu;3;Ford, Mr. Arthur;Mas;26
+1182;Sobreviveu;1;Rheims, Mr. George Alexander Lucien;Mas;27
+1183;Sobreviveu;3;"Daly, Miss. Margaret Marcella Maggie""""";Fem;30
+1184;Não Sobreviveu;3;Nasr, Mr. Mustafa;Mas;25
+1185;Não Sobreviveu;1;Dodge, Dr. Washington;Mas;53
+1186;Não Sobreviveu;3;Wittevrongel, Mr. Camille;Mas;36
+1187;Não Sobreviveu;3;Angheloff, Mr. Minko;Mas;26
+1188;Sobreviveu;2;Laroche, Miss. Louise;Fem;1
+1189;Não Sobreviveu;3;Samaan, Mr. Hanna;Mas;26
+1190;Não Sobreviveu;1;Loring, Mr. Joseph Holland;Mas;30
+1191;Não Sobreviveu;3;Johansson, Mr. Nils;Mas;29
+1192;Não Sobreviveu;3;Olsson, Mr. Oscar Wilhelm;Mas;32
+1193;Não Sobreviveu;2;Malachard, Mr. Noel;Mas;25
+1194;Não Sobreviveu;2;Phillips, Mr. Escott Robert;Mas;43
+1195;Não Sobreviveu;3;Pokrnic, Mr. Tome;Mas;24
+1196;Sobreviveu;3;"McCarthy, Miss. Catherine Katie""""";Fem;14
+1197;Sobreviveu;1;Crosby, Mrs. Edward Gifford (Catherine Elizabeth Halstead);Fem;64
+1198;Não Sobreviveu;1;Allison, Mr. Hudson Joshua Creighton;Mas;30
+1199;Sobreviveu;3;Aks, Master. Philip Frank;Mas;1
+1200;Não Sobreviveu;1;Hays, Mr. Charles Melville;Mas;55
+1201;Não Sobreviveu;3;Hansen, Mrs. Claus Peter (Jennie L Howard);Fem;45
+1202;Não Sobreviveu;3;Cacic, Mr. Jego Grga;Mas;18
+1203;Não Sobreviveu;3;Vartanian, Mr. David;Mas;22
+1204;Não Sobreviveu;3;Sadowitz, Mr. Harry;Mas;55
+1205;Sobreviveu;3;Carr, Miss. Jeannie;Fem;37
+1206;Sobreviveu;1;White, Mrs. John Stuart (Ella Holmes);Fem;55
+1207;Sobreviveu;3;Hagardon, Miss. Kate;Fem;17
+1208;Não Sobreviveu;1;Spencer, Mr. William Augustus;Mas;57
+1209;Não Sobreviveu;2;Rogers, Mr. Reginald Harry;Mas;19
+1210;Não Sobreviveu;3;Jonsson, Mr. Nils Hilding;Mas;27
+1211;Não Sobreviveu;2;Jefferys, Mr. Ernest Wilfred;Mas;22
+1212;Não Sobreviveu;3;Andersson, Mr. Johan Samuel;Mas;26
+1213;Não Sobreviveu;3;Krekorian, Mr. Neshan;Mas;25
+1214;Não Sobreviveu;2;Nesson, Mr. Israel;Mas;26
+1215;Sobreviveu;1;Rowe, Mr. Alfred G;Mas;33
+1216;Sobreviveu;1;Kreuchen, Miss. Emilie;Fem;39
+1217;Não Sobreviveu;3;Assam, Mr. Ali;Mas;23
+1218;Sobreviveu;2;Becker, Miss. Ruth Elizabeth;Fem;12
+1219;Não Sobreviveu;1;"Rosenshine, Mr. George (Mr George Thorne"")""";Mas;46
+1220;Não Sobreviveu;2;Clarke, Mr. Charles Valentine;Mas;29
+1221;Não Sobreviveu;2;Enander, Mr. Ingvar;Mas;21
+1222;Sobreviveu;2;Davies, Mrs. John Morgan (Elizabeth Agnes Mary White) ;Fem;48
+1223;Não Sobreviveu;1;Dulles, Mr. William Crothers;Mas;39
+1224;Não Sobreviveu;3;Thomas, Mr. Tannous;Mas;23
+1225;Sobreviveu;3;"Nakid, Mrs. Said (Waika Mary"" Mowad)""";Fem;19
+1226;Não Sobreviveu;3;Cor, Mr. Ivan;Mas;27
+1227;Não Sobreviveu;1;Maguire, Mr. John Edward;Mas;30
+1228;Não Sobreviveu;2;de Brito, Mr. Jose Joaquim;Mas;32
+1229;Não Sobreviveu;3;Elias, Mr. Joseph;Mas;39
+1230;Não Sobreviveu;2;Denbury, Mr. Herbert;Mas;25
+1231;Não Sobreviveu;3;Betros, Master. Seman;Mas;23
+1232;Não Sobreviveu;2;Fillbrook, Mr. Joseph Charles;Mas;18
+1233;Não Sobreviveu;3;Lundstrom, Mr. Thure Edvin;Mas;32
+1234;Não Sobreviveu;3;Sage, Mr. John George;Mas;25
+1235;Sobreviveu;1;Cardeza, Mrs. James Warburton Martinez (Charlotte Wardle Drake);Fem;58
+1236;Não Sobreviveu;3;van Billiard, Master. James William;Mas;60
+1237;Sobreviveu;3;Abelseth, Miss. Karen Marie;Fem;16
+1238;Não Sobreviveu;2;Botsford, Mr. William Hull;Mas;26
+1239;Sobreviveu;3;Whabee, Mrs. George Joseph (Shawneene Abi-Saab);Fem;38
+1240;Não Sobreviveu;2;Giles, Mr. Ralph;Mas;24
+1241;Sobreviveu;2;Walcroft, Miss. Nellie;Fem;31
+1242;Sobreviveu;1;Greenfield, Mrs. Leo David (Blanche Strouse);Fem;45
+1243;Não Sobreviveu;2;Stokes, Mr. Philip Joseph;Mas;25
+1244;Não Sobreviveu;2;Dibden, Mr. William;Mas;18
+1245;Não Sobreviveu;2;Herman, Mr. Samuel;Mas;49
+1246;Sobreviveu;3;"Dean, Miss. Elizabeth Gladys Millvina""""";Fem;1
+1247;Não Sobreviveu;1;Julian, Mr. Henry Forbes;Mas;50
+1248;Sobreviveu;1;Brown, Mrs. John Murray (Caroline Lane Lamson);Fem;59
+1249;Não Sobreviveu;3;Lockyer, Mr. Edward;Mas;23
+1250;Não Sobreviveu;3;O'Keefe, Mr. Patrick;Mas;11
+1251;Sobreviveu;3;Lindell, Mrs. Edvard Bengtsson (Elin Gerda Persson);Fem;30
+1252;Não Sobreviveu;3;Sage, Master. William Henry;Mas;14
+1253;Sobreviveu;2;Mallet, Mrs. Albert (Antoinette Magnin);Fem;24
+1254;Sobreviveu;2;Ware, Mrs. John James (Florence Louise Long);Fem;31
+1255;Não Sobreviveu;3;Strilic, Mr. Ivan;Mas;27
+1256;Sobreviveu;1;Harder, Mrs. George Achilles (Dorothy Annan);Fem;25
+1257;Sobreviveu;3;Sage, Mrs. John (Annie Bullen);Fem;26
+1258;Não Sobreviveu;3;Caram, Mr. Joseph;Mas;30
+1259;Sobreviveu;3;"Riihivouri, Miss. Susanna Juhantytar Sanni""""";Fem;22
+1260;Sobreviveu;1;Gibson, Mrs. Leonard (Pauline C Boeson);Fem;45
+1261;Não Sobreviveu;2;Pallas y Castello, Mr. Emilio;Mas;29
+1262;Não Sobreviveu;2;Giles, Mr. Edgar;Mas;21
+1263;Sobreviveu;1;Wilson, Miss. Helen Alice;Fem;31
+1264;Não Sobreviveu;1;Ismay, Mr. Joseph Bruce;Mas;49
+1265;Não Sobreviveu;2;Harbeck, Mr. William H;Mas;44
+1266;Sobreviveu;1;Dodge, Mrs. Washington (Ruth Vidaver);Fem;54
+1267;Sobreviveu;1;Bowen, Miss. Grace Scott;Fem;45
+1268;Sobreviveu;3;Kink, Miss. Maria;Fem;22
+1269;Não Sobreviveu;2;"Cotterill, Mr. Henry Harry""""";Mas;21
+1270;Não Sobreviveu;1;Hipkins, Mr. William Edward;Mas;55
+1271;Sobreviveu;3;Asplund, Master. Carl Edgar;Mas;5
+1272;Sobreviveu;3;O'Connor, Mr. Patrick;Mas;1
+1273;Não Sobreviveu;3;Foley, Mr. Joseph;Mas;26
+1274;Sobreviveu;3;Risien, Mrs. Samuel (Emma);Fem;5
+1275;Sobreviveu;3;McNamee, Mrs. Neal (Eileen O'Leary);Fem;19
+1276;Não Sobreviveu;2;"Wheeler, Mr. Edwin Frederick""""";Mas;26
+1277;Sobreviveu;2;Herman, Miss. Kate;Fem;24
+1278;Não Sobreviveu;3;Aronsson, Mr. Ernst Axel Algot;Mas;24
+1279;Não Sobreviveu;2;Ashby, Mr. John;Mas;57
+1280;Não Sobreviveu;3;Canavan, Mr. Patrick;Mas;21
+1281;Sobreviveu;3;Palsson, Master. Paul Folke;Mas;6
+1282;Não Sobreviveu;1;Payne, Mr. Vivian Ponsonby;Mas;23
+1283;Sobreviveu;1;Lines, Mrs. Ernest H (Elizabeth Lindsey James);Fem;51
+1284;Não Sobreviveu;3;Abbott, Master. Eugene Joseph;Mas;13
+1285;Não Sobreviveu;2;Gilbert, Mr. William;Mas;47
+1286;Não Sobreviveu;3;Kink-Heilmann, Mr. Anton;Mas;29
+1287;Sobreviveu;1;Smith, Mrs. Lucien Philip (Mary Eloise Hughes);Fem;18
+1288;Não Sobreviveu;3;Colbert, Mr. Patrick;Mas;24
+1289;Sobreviveu;1;Frolicher-Stehli, Mrs. Maxmillian (Margaretha Emerentia Stehli);Fem;48
+1290;Não Sobreviveu;3;Larsson-Rondberg, Mr. Edvard A;Mas;22
+1291;Não Sobreviveu;3;Conlon, Mr. Thomas Henry;Mas;31
+1292;Sobreviveu;1;Bonnell, Miss. Caroline;Fem;30
+1293;Não Sobreviveu;2;Gale, Mr. Harry;Mas;38
+1294;Sobreviveu;1;Gibson, Miss. Dorothy Winifred;Fem;22
+1295;Não Sobreviveu;1;Carrau, Mr. Jose Pedro;Mas;17
+1296;Não Sobreviveu;1;Frauenthal, Mr. Isaac Gerald;Mas;43
+1297;Não Sobreviveu;2;"Nourney, Mr. Alfred (Baron von Drachstedt"")""";Mas;20
+1298;Não Sobreviveu;2;Ware, Mr. William Jeffery;Mas;23
+1299;Sobreviveu;1;Widener, Mr. George Dunton;Mas;50
+1300;Sobreviveu;3;"Riordan, Miss. Johanna Hannah""""";Fem;23
+1301;Sobreviveu;3;Peacock, Miss. Treasteall;Fem;3
+1302;Sobreviveu;3;Naughton, Miss. Hannah;Fem;25
+1303;Sobreviveu;1;Minahan, Mrs. William Edward (Lillian E Thorpe);Fem;37
+1304;Sobreviveu;3;Henriksson, Miss. Jenny Lovisa;Fem;28
+1305;Não Sobreviveu;3;Spector, Mr. Woolf;Mas;26
+1306;Sobreviveu;1;Oliva y Ocana, Dona. Fermina;Fem;39
+1307;Não Sobreviveu;3;Saether, Mr. Simon Sivertsen;Mas;39
+1308;Não Sobreviveu;3;Ware, Mr. Frederick;Mas;26
+1309;Não Sobreviveu;3;Peter, Master. Michael J;Mas;25

@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pkl
+
+# Arquivos gerados pelos notebooks
+notebooks/*.txt
+notebooks/*.json
+notebooks/dados_excel_lojas.xlsx
+
+# Documentos pessoais
+*.pdf
